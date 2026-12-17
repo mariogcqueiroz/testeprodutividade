@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+resultados_circuito/
+*.zip
+.DS_Store
